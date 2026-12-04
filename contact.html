@@ -255,6 +255,16 @@
             border-color: var(--color-charcoal);
         }
 
+
+        /* Contact photo: fills the space under the email, bottom-aligned with the affiliations box */
+        .contact-info { display: flex; flex-direction: column; }
+        .contact-photo { flex: 1 1 0; min-height: 0; position: relative; }
+        .contact-photo img { position: absolute; top: 0; left: 0; height: 100%; width: auto; display: block; }
+        @media (max-width: 768px) {
+            .contact-photo { flex: none; position: static; }
+            .contact-photo img { position: static; width: 100%; max-width: 320px; height: auto; }
+        }
+
         /* Footer */
         footer {
             background: var(--color-warm-white);
@@ -419,12 +429,8 @@
                     </p>
                 </div>
 
-                <div class="contact-block">
-                    </p>
-                </div>
-
-                <div class="contact-block">
-                                        </p>
+                <div class="contact-photo">
+                    <img src="pepper-culpepper-portrait.jpg" alt="Pepper Culpepper speaking at a lectern">
                 </div>
             </div>
 
@@ -478,7 +484,7 @@
     <footer>
         <div class="footer-inner">
             <div class="footer-left">
-                <p>&copy; 2026 Pepper Culpepper. Design by Nicholas Centrella.</p>
+                <p>&copy; 2026 Pepper Culpepper. Photo Credit: Sophie Bolton. Design by Nicholas Centrella.</p>
             </div>
         </div>
     </footer>
